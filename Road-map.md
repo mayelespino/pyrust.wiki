@@ -43,3 +43,25 @@
 - /proc/dynamic_debug/control
 - /proc/scsi/device_info
 - /proc/zoneinfo
+
+## /etc/
+- /etc/environment
+- /etc/machine-id
+- /etc/timezone
+- /etc/services
+
+## /var/
+
+- /var/crash - This is a directory
+- /var/log/auth.log
+- /var/log/bootstrap.log
+- /var/log/dpkg.log
+- /var/log/kern.log
+- /var/log/alternatives.log
+- /var/log/syslog
+- /var/log/dmesg
+- /var/log/wtmp
+- /var/log/sysstat - This is a directory
+- /var/log/unattended-upgrades - This is a directory
+- /var/log/journal/5a9129eea2104f8e915ef1d61a342424/system.journal
+- /var/log/journal/5a9129eea2104f8e915ef1d61a342424/user-1000.journal

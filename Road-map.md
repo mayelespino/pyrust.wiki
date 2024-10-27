@@ -65,3 +65,4 @@
 - /var/log/unattended-upgrades - This is a directory
 - /var/log/journal/5a9129eea2104f8e915ef1d61a342424/system.journal
 - /var/log/journal/5a9129eea2104f8e915ef1d61a342424/user-1000.journal
+- /var/run/systemd/ - This is a directory

@@ -1,9 +1,20 @@
-# version 0.3.0
+## version 0.2.0
 
+- read_txt : Returns a list of strings, one line each.
+- read_csv : Returns a list of lists of strings, one string on each column.
 
-# TODO
+## version 0.3.0
 
-## Next version
+- read_proc_stat_cpu : Returns a dictionary with data from the first line from /proc/stat, which corresponds to the consolidated CPU data.
+- read_proc_meminfo : Returns a list of dictionaries with data from /proc/meminfo.
+- read_proc_vmstat : Returns a dictionary with data from the first line from /proc/vmstat.
+- read_proc_pid_stat : Returns a list of dictionaries with the data from  /proc/<PID>/stat file. One dictionary per pid. Please read man 5 proc for more information.
+
+----
+
+## TODO
+
+## version 0.4.0
 
 - /etc/os-release
 - /etc/hostname

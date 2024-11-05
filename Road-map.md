@@ -16,8 +16,6 @@
 
 ## version 0.4.0
 
-- /etc/os-release
-- /etc/hostname
 - /proc/cpuinfo
 - /proc/vmstat
 - /proc/diskstats
@@ -26,9 +24,8 @@
 - /proc/pressure/cpu
 - /proc/pressure/io
 - /proc/pressure/memory
-
-### /etc/
-
+- /etc/os-release
+- /etc/hostname
 - /etc/environment
 - /etc/machine-id
 - /etc/timezone
@@ -38,7 +35,7 @@
 
 
 - /proc/stat Done??
-- /proc.vmstat Done??
+- /proc/vmstat Done??
 
 
 ## Later versions

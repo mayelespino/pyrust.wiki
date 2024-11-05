@@ -1,4 +1,4 @@
-# Kudos 
+# Tutorials and how-to articles 
 
 This page is to recognize the content creators and authors of tutorials that helped along the way!
 

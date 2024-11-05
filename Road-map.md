@@ -8,7 +8,7 @@
 - read_proc_stat_cpu : Returns a dictionary with data from the first line from /proc/stat, which corresponds to the consolidated CPU data.
 - read_proc_meminfo : Returns a list of dictionaries with data from /proc/meminfo.
 - read_proc_vmstat : Returns a dictionary with data from the first line from /proc/vmstat.
-- read_proc_pid_stat : Returns a list of dictionaries with the data from  /proc/<PID>/stat file. One dictionary per pid. Please read man 5 proc for more information.
+- read_proc_pid_stat : Returns a list of dictionaries with the data from  /proc/{PID}/stat file. One dictionary per pid. Please read man 5 proc for more information.
 
 ----
 
@@ -27,8 +27,19 @@
 - /proc/pressure/io
 - /proc/pressure/memory
 
+### /etc/
+
+- /etc/environment
+- /etc/machine-id
+- /etc/timezone
+- /etc/services
+
+
+
+
 - /proc/stat Done??
 - /proc.vmstat Done??
+
 
 ## Later versions
 
@@ -54,12 +65,6 @@
 - /proc/dynamic_debug/control
 - /proc/scsi/device_info
 - /proc/zoneinfo
-
-## /etc/
-- /etc/environment
-- /etc/machine-id
-- /etc/timezone
-- /etc/services
 
 ## /var/
 

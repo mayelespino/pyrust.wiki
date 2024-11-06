@@ -1,20 +1,22 @@
-## version 0.2.0
+# DIAGNOSTICS.PY
+
+----
+
+# MYLUTILS 
+
+## mylutils version 0.2.0
 
 - read_txt : Returns a list of strings, one line each.
 - read_csv : Returns a list of lists of strings, one string on each column.
 
-## version 0.3.0
+## mylutils version 0.3.0
 
 - read_proc_stat_cpu : Returns a dictionary with data from the first line from /proc/stat, which corresponds to the consolidated CPU data.
 - read_proc_meminfo : Returns a list of dictionaries with data from /proc/meminfo.
 - read_proc_vmstat : Returns a dictionary with data from the first line from /proc/vmstat.
 - read_proc_pid_stat : Returns a list of dictionaries with the data from  /proc/{PID}/stat file. One dictionary per pid. Please read man 5 proc for more information.
 
-----
-
-## TODO
-
-## version 0.4.0
+## TODO: version 0.4.0
 
 - /proc/cpuinfo
 - /proc/vmstat
@@ -31,14 +33,13 @@
 - /etc/timezone
 - /etc/services
 
-
-
+?????
 
 - /proc/stat Done??
 - /proc/vmstat Done??
 
 
-## Later versions
+## TODO: Later versions
 
 - /proc/devices
 - /proc/filesystems

@@ -18,3 +18,15 @@ Each version will differ on what functions of __mylutils__ they call and how the
 
 __diagnostics.py__ will also read from __prometheus__ node exporters. 
 
+# Would you like to get involved?
+
+Please consider contributing to this open source project, consider the following documents:
+
+- [Contributing](https://github.com/mayelespino/pyrust/blob/main/CONTRIBUTING.md)
+- [Contributor Covenant Code of Conduct](https://github.com/mayelespino/pyrust/blob/main/CODE_OF_CONDUCT.md)
+- [GNU General Public License v3.0](https://github.com/mayelespino/pyrust/blob/main/LICENSE)
+
+if you have any questions please contact:
+
+- <mayel.espino@gmail.com>
+

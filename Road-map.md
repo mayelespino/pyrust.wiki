@@ -1,8 +1,22 @@
 # DIAGNOSTICS.PY
 
+This will be a python program that uses __the mylutils package__ , written in Rust, that reads the same system files that utilities like PS, TOP and others read. Many of them are in the __/proc__ folder.
+
+__diagnostics.py__ will call the functions in __mylutils__ to perform some basic diagnostics. This can evolved into a few versions:
+
+- a salt module version.
+- a version that can be run on the command line.
+- a version to run inside a container or a VM.
+
+Each version will differ on what functions of __mylutils__ they call and how they use them to perform their diagnostics.
+
+__diagnostics.py__ will also read from __prometheus__ node exporters. 
+
+
+
 ----
 
-# MYLUTILS 
+# MYLUTILS PKG
 
 ## mylutils version 0.2.0
 

@@ -1,8 +1,8 @@
-# pyrust
+# PYRUST
 
 Pyrust will be comprised of __mylutils__  and some diagnostics programs, variations of __diagnostics.py__.
 
-## MYUTILS.PY
+## MYUTILS PACKAGE (PKG)
 
 __mylutils__ is a python package, written in Rust, that reads the same system files that utilities like PS, TOP and others read. Many of them are in the __/proc__ folder.
 
